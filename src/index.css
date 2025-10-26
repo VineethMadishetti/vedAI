@@ -1,0 +1,36 @@
+/* src/index.css */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    /* CHANGED: Swapped to the new light theme colors */
+    @apply bg-background text-primary-text font-sans;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  section {
+    @apply py-20 sm:py-24;
+  }
+}
+
+/* in src/index.css */
+@layer components {
+  .form-input-contact {
+    @apply w-full rounded-lg py-3 px-4 bg-white/10 text-white placeholder-gray-300 ring-1 ring-transparent focus:ring-2 outline-none transition-all;
+  }
+}
+/* @keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+} */
+/* .animate-gradient-x {
+  background-size: 200% 200%;
+  animation: gradient-x 8s ease infinite;
+} */
+

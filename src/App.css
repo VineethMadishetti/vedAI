@@ -1,0 +1,12 @@
+/*
+  We use a CSS animation here so Framer Motion's `viewport` prop can trigger it
+  by simply adding the class name.
+*/
+.animate-on-scroll {
+  animation: fade-in-up 0.8s ease-out forwards;
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(20px);
+}
